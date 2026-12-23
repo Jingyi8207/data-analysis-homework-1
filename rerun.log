@@ -1,0 +1,6 @@
+已输出 titanic_student_train_cleaned.csv, shape: (445, 9)
+BGD        训练准确率: 0.8180  最终loss: 0.4197
+SGD        训练准确率: 0.8202  最终loss: 0.4221
+mini-batch 训练准确率: 0.8157  最终loss: 0.4198
+已输出 loss_curves.png
+已输出 submit.txt, 生存人数: 145 / 446

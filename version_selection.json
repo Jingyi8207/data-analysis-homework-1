@@ -1,0 +1,10 @@
+{
+  "retained_version": "titanic",
+  "test_accuracy": 0.820627802690583,
+  "previous_test_accuracy": 0.8071748878923767,
+  "accuracy_gain": 0.013452914798206317,
+  "prediction_rows": 446,
+  "survivor_predictions": 145,
+  "different_predictions_from_previous": 40,
+  "evaluation_note": "测试真实标签来自作业2提供的同一测试集，仅用于本次成品复核，不参与titanic候选训练。"
+}
